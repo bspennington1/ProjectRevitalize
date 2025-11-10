@@ -1,0 +1,6 @@
+C:\Users\bpennington\source\repos\ProjectRevitalize\ProjectRevitalize\obj\Debug\ProjectRevitalize.csproj.AssemblyReference.cache
+C:\Users\bpennington\source\repos\ProjectRevitalize\ProjectRevitalize\obj\Debug\ProjectRevitalize.csproj.CoreCompileInputs.cache
+C:\Users\bpennington\source\repos\ProjectRevitalize\ProjectRevitalize\bin\Debug\ProjectRevitalize.dll
+C:\Users\bpennington\source\repos\ProjectRevitalize\ProjectRevitalize\bin\Debug\ProjectRevitalize.pdb
+C:\Users\bpennington\source\repos\ProjectRevitalize\ProjectRevitalize\obj\Debug\ProjectRevitalize.dll
+C:\Users\bpennington\source\repos\ProjectRevitalize\ProjectRevitalize\obj\Debug\ProjectRevitalize.pdb
